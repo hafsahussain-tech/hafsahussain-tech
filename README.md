@@ -7,7 +7,7 @@
 [![GitHub](https://img.shields.io/badge/GitHub-hafsahussain--tech-181717?style=for-the-badge&logo=github)](https://github.com/hafsahussain-tech)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/hafsa-hussain-513b3b324/)
 [![Instagram](https://img.shields.io/badge/Design-Graphico%20Studio-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/graphico.studio2.0/)
-[![Email](https://img.shields.io/badge/Email-Contact-9B59B6?style=for-the-badge&logo=gmail&logoColor=white)](mailto:<your-email>)
+[![Email](https://img.shields.io/badge/Email-itsmehafsay@gmail.com-9B59B6?style=for-the-badge&logo=gmail&logoColor=white)](mailto:itsmehafsay@gmail.com)
 
 </div>
 
@@ -93,7 +93,7 @@ Under **Graphico Studio** I create brand identities, packaging concepts and soci
 
 Open to **internships, collaborations and freelance Flutter projects**.
 
-📧 `<your-email>` &nbsp;|&nbsp; 💼 [LinkedIn](https://www.linkedin.com/in/hafsa-hussain-513b3b324/)
+📧 [itsmehafsay@gmail.com](mailto:itsmehafsay@gmail.com) &nbsp;|&nbsp; 💼 [LinkedIn](https://www.linkedin.com/in/hafsa-hussain-513b3b324/)
 
 <div align="center">
 
