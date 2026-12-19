@@ -1,106 +1,102 @@
 <div align="center">
 
-# Hafsa Hussain
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:6C3FC5,100:9B59B6&height=180&section=header&text=Hafsa%20Hussain&fontSize=42&fontColor=ffffff&fontAlignY=38&desc=Flutter%20Developer%20%C2%B7%20Mobile%20Apps%20%C2%B7%20UI%2FUX%20Design&descSize=16&descAlignY=58" width="100%" />
 
-**Flutter Developer · Mobile App Developer · UI/UX Designer**
+**I build fast, clean and scalable cross-platform mobile apps — from Figma to production.**
 
-Building clean, scalable cross-platform apps with Flutter, Dart & Firebase.
-
-<br>
-
-[![GitHub](https://img.shields.io/badge/GitHub-hafsahussain--tech-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/hafsahussain-tech)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Hafsa%20Hussain-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/hafsa-hussain-513b3b324/)
-[![Instagram](https://img.shields.io/badge/Instagram-Graphico%20Studio-E4405F?style=flat-square&logo=instagram&logoColor=white)](https://www.instagram.com/graphico.studio2.0/)
+[![GitHub](https://img.shields.io/badge/GitHub-hafsahussain--tech-181717?style=for-the-badge&logo=github)](https://github.com/hafsahussain-tech)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/hafsa-hussain-513b3b324/)
+[![Instagram](https://img.shields.io/badge/Design-Graphico%20Studio-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/graphico.studio2.0/)
+[![Email](https://img.shields.io/badge/Email-Contact-9B59B6?style=for-the-badge&logo=gmail&logoColor=white)](mailto:<your-email>)
 
 </div>
 
 ---
 
-## About Me
+## 👩‍💻 About
 
-I'm a Flutter developer and BSIT student at Benazir Bhutto Shaheed University Lyari (BBSUL), with a strong interest in the space where engineering meets design. I build mobile applications with clean architecture, polished interfaces and reliable backend integration, and I work on both academic and professional team projects.
+Flutter developer and BSIT student at **Benazir Bhutto Shaheed University Lyari (BBSUL)**. I work at the intersection of engineering and design, building apps that are not only functional but also feel good to use.
 
-- 📱 Cross-platform mobile development with Flutter & Dart
-- 🔌 REST API and Firebase integration
-- 🎨 Turning Figma designs into pixel-accurate UI
-- 🧩 Structured state management and navigation
-- 📚 Always learning and improving my craft
+- 📱 Cross-platform apps with **Flutter & Dart**
+- 🧱 Structured state management (**Provider, BLoC**) and navigation (**GoRouter**)
+- 🔌 **REST API (Dio)** and **Firebase** integration
+- 🎨 Pixel-accurate UI from **Figma** designs
+- 🤝 Experience working in team projects with a tech lead and collaborators
+
+### 🔭 Currently
+- Building and shipping Flutter apps in team and academic projects
+- Deepening my knowledge of app architecture and clean code
+- Exploring Supabase and advanced Firebase features
 
 ---
 
-## Tech Stack
+## 🛠️ Tech Stack
 
-| Area | Technologies |
+<div align="center">
+
+| | |
 |---|---|
-| **Mobile** | Flutter, Dart, Android Studio, Responsive UI |
-| **State Management** | Provider, BLoC |
-| **Navigation** | GoRouter, Nested Navigators |
-| **Backend & APIs** | Firebase (Auth, Firestore, FCM), Supabase, REST APIs (Dio) |
-| **Languages** | Dart, Java, Python |
-| **Design** | Figma, Canva, UI/UX, Brand Identity |
-| **Tools** | Git, GitHub, VS Code |
-
-<div align="center">
-
-<img src="https://skillicons.dev/icons?i=flutter,dart,java,python,firebase,supabase,androidstudio,git,github,vscode,figma" />
+| **Mobile** | ![Flutter](https://img.shields.io/badge/Flutter-02569B?logo=flutter&logoColor=white) ![Dart](https://img.shields.io/badge/Dart-0175C2?logo=dart&logoColor=white) ![Android Studio](https://img.shields.io/badge/Android%20Studio-3DDC84?logo=androidstudio&logoColor=white) |
+| **State & Navigation** | ![Provider](https://img.shields.io/badge/Provider-6C3FC5) ![BLoC](https://img.shields.io/badge/BLoC-0175C2) ![GoRouter](https://img.shields.io/badge/GoRouter-02569B) |
+| **Backend & APIs** | ![Firebase](https://img.shields.io/badge/Firebase-FFCA28?logo=firebase&logoColor=black) ![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?logo=supabase&logoColor=white) ![REST](https://img.shields.io/badge/REST%20API-Dio-9B59B6) |
+| **Languages** | ![Dart](https://img.shields.io/badge/Dart-0175C2?logo=dart&logoColor=white) ![Java](https://img.shields.io/badge/Java-ED8B00?logo=openjdk&logoColor=white) ![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white) |
+| **Design & Tools** | ![Figma](https://img.shields.io/badge/Figma-F24E1E?logo=figma&logoColor=white) ![Canva](https://img.shields.io/badge/Canva-00C4CC?logo=canva&logoColor=white) ![Git](https://img.shields.io/badge/Git-F05032?logo=git&logoColor=white) ![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?logo=visualstudiocode&logoColor=white) |
 
 </div>
 
 ---
 
-## Featured Projects
+## 🚀 Featured Projects
 
-### 📦 [StockSense](https://github.com/hafsahussain-tech/StockSense-) — Inventory Management App
-Barcode scanning, real-time inventory tracking, low-stock alerts, reports & analytics, role-based access and full CRUD.
-`Flutter` `Dart` `Barcode API`
+| Project | Description | Stack |
+|---|---|---|
+| 📦 **[StockSense](https://github.com/hafsahussain-tech/StockSense-)** | Inventory management with barcode scanning, real-time tracking, low-stock alerts, analytics and role-based access | `Flutter` `Dart` `Barcode API` |
+| 🍔 **QuickServe** | Food delivery app with smooth browsing, Firebase backend and push notifications | `Flutter` `Firebase` `FCM` |
+| 🎯 **Goal App** | Goal tracking app with authentication and REST API integration | `Flutter` `REST API` |
+| 🎓 **Student Portal** | BBSUL student services portal with authentication and modern UI | `Flutter` `Dart` |
 
-### 🍔 QuickServe — Food Delivery App
-Food browsing, delivery-focused UI, Firebase integration and push notifications with a responsive interface.
-`Flutter` `Dart` `Firebase` `FCM`
+<!-- Add screenshots here for a much stronger profile:
+<p align="center">
+  <img src="assets/stocksense-1.png" width="23%" />
+  <img src="assets/stocksense-2.png" width="23%" />
+  <img src="assets/quickserve-1.png" width="23%" />
+  <img src="assets/quickserve-2.png" width="23%" />
+</p>
+-->
 
-### 🎯 Goal App — Goal Tracking App
-Personal goal management with authentication, REST API integration and a clean mobile interface.
-`Flutter` `Dart` `REST API`
-
-### 🎓 Student Portal — BBSUL
-Student services portal with authentication and a simple, modern mobile experience.
-`Flutter` `Dart`
-
-> 🔗 More projects: [github.com/hafsahussain-tech?tab=repositories](https://github.com/hafsahussain-tech?tab=repositories)
-
----
-
-## Design Work
-
-Alongside development I create graphic design, social media content, packaging and brand identity work under **Graphico Studio**.
-
-- Brand identity & packaging concepts
-- Social media design
-- Mobile UI/UX design in Figma
-
-🎨 Portfolio: [Instagram](https://www.instagram.com/graphico.studio2.0/) · [Behance](<your-behance-link>)
+📂 See all repositories: **[github.com/hafsahussain-tech?tab=repositories](https://github.com/hafsahussain-tech?tab=repositories)**
 
 ---
 
-## GitHub Stats
+## 🎨 Design Work
+
+Under **Graphico Studio** I create brand identities, packaging concepts and social media designs, and I bring the same design sense into my app UIs.
+
+`Brand Identity` `Packaging Design` `Social Media` `Mobile UI/UX` `Figma` `Canva`
+
+🔗 [Instagram](https://www.instagram.com/graphico.studio2.0/) · [Behance](<your-behance-link>)
+
+---
+
+## 📊 GitHub Stats
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=hafsahussain-tech&show_icons=true&hide_border=true&theme=default" />
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=hafsahussain-tech&layout=compact&hide_border=true&theme=default" />
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=hafsahussain-tech&show_icons=true&hide_border=true&bg_color=0D1117&title_color=9B59B6&icon_color=9B59B6&text_color=C9D1D9" />
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=hafsahussain-tech&layout=compact&hide_border=true&bg_color=0D1117&title_color=9B59B6&text_color=C9D1D9" />
 
 </div>
 
 ---
 
-## Let's Connect
+## 🤝 Let's Work Together
 
-I'm open to collaboration, internships and freelance opportunities.
+Open to **internships, collaborations and freelance Flutter projects**.
 
-📧 `<your-email>` · 💼 [LinkedIn](https://www.linkedin.com/in/hafsa-hussain-513b3b324/)
+📧 `<your-email>` &nbsp;|&nbsp; 💼 [LinkedIn](https://www.linkedin.com/in/hafsa-hussain-513b3b324/)
 
 <div align="center">
 
-*Build · Create · Innovate*
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:9B59B6,100:6C3FC5&height=90&section=footer" width="100%" />
 
 </div>
